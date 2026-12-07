@@ -1,0 +1,1 @@
+Prod died at 3 AM because someone pushed a 'quick fix' at 2:55, it worked on staging, and the only person watching the deploy was the intern's laptop, which went to sleep.
